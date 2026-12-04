@@ -2,8 +2,8 @@
 
 body {
     margin: 0; padding: 0; overflow: hidden;
-    background: #dfdad0;
-    background-image: radial-gradient(circle at 50% 30%, rgba(255,255,255,0.4) 0%, transparent 70%), linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px);
+    background-image: url("junk/wall.png");
+    background-color: #cccccc;
     background-size: 100% 100%, 100% 30px;
     font-family: 'Segoe UI', sans-serif; user-select: none;
 }
