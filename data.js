@@ -199,4 +199,40 @@ const songDatabase = [
     link: "https://www.youtube.com/watch?v=AuMcCiwNazo",
     meanScore: "3.4/5"
 },
+{
+    startDate: "19-10-2026",
+    endDate: "25-10-2026",
+    submitter: "shogun",
+    title: "illuminate by Minami Kuribayashi",
+    link: "https://youtu.be/IKoK0pejVjM?si=-oxNjMTYZW2lSR2e",
+    meanScore: "4.5/5"
+},{
+    startDate: "26-10-2026",
+    endDate: "01-11-2026",
+    submitter: "B1G2B3N",
+    title: "Give a Little by LeGrand x CG5",
+    link: "https://www.youtube.com/watch?v=ZBFhBPo-yqc",
+    meanScore: "3.4/5"
+},{
+    startDate: "02-11-2026",
+    endDate: "08-11-2026",
+    submitter: "Jokobo",
+    title: "制服DOLL by M.A.O",
+    link: "https://www.youtube.com/watch?v=zu09BwyK4js",
+    meanScore: "3.67/5"
+},{
+    startDate: "09-11-2026",
+    endDate: "15-11-2026",
+    submitter: "Duck",
+    title: "Uninstall by Chiaki Ishikawa",
+    link: "https://www.youtube.com/watch?v=aTvexNLRwHw",
+    meanScore: "3.4/5"
+},{
+    startDate: "16-11-2026",
+    endDate: "22-11-2026",
+    submitter: "Lady Avalon",
+    title: "Looping the Rooms by MEAT [cover]",
+    link: "https://www.youtube.com/watch?v=eYqve4tL7Fw",
+    meanScore: "4/5"
+},
 ];
